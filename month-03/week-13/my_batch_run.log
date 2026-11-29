@@ -1,0 +1,24 @@
+2026-11-29 21:00:58,097 INFO Converted ajebo.csv: 1 points
+2026-11-29 21:00:58,174 INFO Converted ajura.csv: 1 points
+2026-11-29 21:00:58,224 INFO Converted all_markets.csv: 13 points
+2026-11-29 21:00:58,227 ERROR Failed on broken_ward.csv: missing required coordinate columns: ['X', 'Y']
+2026-11-29 21:00:58,263 INFO Converted egbeda.csv: 2 points
+2026-11-29 21:00:58,296 INFO Converted ibafo.csv: 1 points
+2026-11-29 21:00:58,335 INFO Converted magboro.csv: 1 points
+2026-11-29 21:00:58,375 INFO Converted maloko_asipa.csv: 1 points
+2026-11-29 21:00:58,414 INFO Converted molokiki.csv: 2 points
+2026-11-29 21:00:58,458 INFO Converted mowe.csv: 2 points
+2026-11-29 21:00:58,504 INFO Converted ofada.csv: 2 points
+2026-11-29 21:00:58,511 INFO Finished 11 files in 1.1 seconds
+2026-11-29 21:08:29,965 INFO Skipping ajebo.csv, output already exists
+2026-11-29 21:08:29,966 INFO Skipping ajura.csv, output already exists
+2026-11-29 21:08:29,966 INFO Skipping all_markets.csv, output already exists
+2026-11-29 21:08:29,970 ERROR Failed on broken_ward.csv: missing required coordinate columns: ['X', 'Y']
+2026-11-29 21:08:29,971 INFO Skipping egbeda.csv, output already exists
+2026-11-29 21:08:29,971 INFO Skipping ibafo.csv, output already exists
+2026-11-29 21:08:29,971 INFO Skipping magboro.csv, output already exists
+2026-11-29 21:08:29,972 INFO Skipping maloko_asipa.csv, output already exists
+2026-11-29 21:08:29,972 INFO Skipping molokiki.csv, output already exists
+2026-11-29 21:08:29,972 INFO Skipping mowe.csv, output already exists
+2026-11-29 21:08:29,972 INFO Skipping ofada.csv, output already exists
+2026-11-29 21:08:29,978 INFO Finished 11 files in 0.0 seconds
