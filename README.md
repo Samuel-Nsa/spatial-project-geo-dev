@@ -42,5 +42,6 @@ Spatial evaluation of geographic access to formal market nodes across rural sett
 * **[Week 10: GeoPandas & Spatial Joins](./month-03/week-10/)** — Loaded, checked, joined and mapped custom `obafemi_owode_settlement` layer in code.
 - **[Week 11: CRS & Spatial Operations](./month-03/week-11/)** — Reprojected to EPSG: 32631 and measured settlement areas and market accessibility.
 * **[Week 12: Rasters](./month-03/week-12/)** — Computed NDVI for Obafemi-Owode LGA and summarised it per settlement/ward.
+- **[Week 13: Batch Processing and Automation](./month-03/week-13/)** — Automated folder-wide CSV-to-GeoPackage conversion with error-resilient batch loops, logging, run summaries, and standardised column renaming in code while keeping raw files untouched.
 
 "Built as part of GeoDev Lab Africa (Cohort One)
