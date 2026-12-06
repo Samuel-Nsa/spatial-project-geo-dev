@@ -13,3 +13,4 @@ _pycache_/
 .DS_Store
 Thumbs.db
 .vscode/*.aux.xml
+__pycache__/
