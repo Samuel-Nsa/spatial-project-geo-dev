@@ -45,7 +45,7 @@ Spatial evaluation of geographic access to formal market nodes across rural sett
 - 📁 **[Week 11: CRS & Spatial Operations](./month-03/week-11/)** — Reprojected to EPSG: 32631 and measured settlement areas and market accessibility.
 * 📁 **[Week 12: Rasters](./month-03/week-12/)** — Computed NDVI for Obafemi-Owode LGA and summarised it per settlement/ward.
 - 📁 **[Week 13: Batch Processing and Automation](./month-03/week-13/)** — Automated folder-wide CSV-to-GeoPackage conversion with error-resilient batch loops, logging, run summaries, and standardised column renaming in code while keeping raw files untouched; `my_batch.py` processes Obafemi-Owode market CSVs (`X`/`Y` coordinates in `EPSG:32631` into GeoPackages) for every file in a folder and logs each run.
-- **[Week 14: Pipeline](./month-03/week-14/)** — One command builds market reach, elevation, and NDVI indicators for Obafemi-Owode LGA.
+- 📁 **[Week 14: Pipeline](./month-03/week-14/)** — One command builds market reach, elevation, and NDVI indicators for Obafemi-Owode LGA.
 
 > **Month 3 reflection:** Separating reusable spatial helper functions (`ward_tools.py`) from project configuration and execution stages (`pipeline.py`) finally clicked this month, making it easy to debug geometry mismatches without rewriting analysis logic. Handling edge cases across real datasets—such as converting point settlements into an analytical polygon grid and guarding zonal statistics at raster tile boundaries—still requires careful checking. Overall, the pipeline shows a clear spatial divide in Obafemi-Owode LGA: strong 5 km market coverage along the southwestern expressway corridor and major town clusters, contrasted with large underserved rural stretches in the central and northern interior.
 
