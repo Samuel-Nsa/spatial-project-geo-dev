@@ -1,7 +1,8 @@
-2026-12-06 12:31:02,129 INFO Loaded 12 wards, 41 facilities, 12 population rows
-2026-12-06 12:31:02,192 INFO Reprojected everything to EPSG:32631
-2026-12-06 12:31:02,484 INFO Analysis complete
-2026-12-06 12:31:02,485 INFO Check passed: all 41 facilities counted once
-2026-12-06 12:31:02,486 INFO Check passed: every percentage is between 0 and 100
-2026-12-06 12:31:03,837 INFO Wrote outputs to month-03/week-14/outputs
-2026-12-06 12:31:03,837 INFO Pipeline finished in 1.8 seconds
+2026-12-06 19:17:03,970 INFO Loaded 1066 wards, 13 markets, 1066 population rows
+2026-12-06 19:17:04,079 INFO Converted point layer into 373 grid polygons (2500 m)
+2026-12-06 19:17:04,079 INFO Reprojected everything to EPSG:32631
+2026-12-06 19:17:05,585 INFO Analysis complete
+2026-12-06 19:17:05,585 INFO Check passed: all 13 markets counted once
+2026-12-06 19:17:05,586 INFO Check passed: every percentage is between 0 and 100
+2026-12-06 19:17:07,128 INFO Wrote outputs to month-03/week-14/outputs
+2026-12-06 19:17:07,128 INFO Pipeline finished in 3.3 seconds
